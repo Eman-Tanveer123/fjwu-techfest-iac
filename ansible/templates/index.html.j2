@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FJWU Tech Fest</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 3rem; background: #f5f7fb; color: #1b2430; }
+    .card { max-width: 600px; padding: 2rem; background: #fff; border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+    .badge { display: inline-block; padding: 0.35rem 0.7rem; background: #0f4c81; color: #fff; border-radius: 6px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>FJWU Tech Fest Website</h1>
+    <p>Automated deployment via Terraform + Ansible.</p>
+    <p>Served by Hostname: <span class="badge">{{ ansible_hostname }}</span></p>
+  </div>
+</body>
+</html>

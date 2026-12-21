@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!*.tfvars.example
+
+# SSH Keys / Secrets
+*.pem
+*.key
+id_rsa*
+*.pub
+
+# Ansible / OS
+*.retry
+__pycache__/
+.DS_Store
+Thumbs.db
